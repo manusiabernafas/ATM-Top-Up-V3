@@ -1,0 +1,16 @@
+Daftar Validasi ID
+
+Mobile Legend -> ml
+Free Fire -> ff
+Genshin Impact -> gi
+Sausage Man -> sm
+Call of Duty -> cm
+PUBG Mobile -> pubg
+Arena of Valor -> ao
+Lord Mobile -> lm
+Valorant -> v
+Ragnarok -> rm
+Life After -> lf
+Shell Fire -> sf
+Higgs Domino -> hd
+Speed Drifters -> sd

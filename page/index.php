@@ -1,0 +1,1 @@
+header('location: https://vgames.xflazz.store/');

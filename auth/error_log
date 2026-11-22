@@ -1,0 +1,20 @@
+[21-Oct-2022 02:44:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function load() in /home/lynchsto/public_html/auth/register.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/lynchsto/public_html/auth/register.php on line 3
+[21-Oct-2022 02:44:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function load() in /home/lynchsto/public_html/auth/register.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/lynchsto/public_html/auth/register.php on line 3
+[21-Oct-2022 02:44:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function load() in /home/lynchsto/public_html/auth/register.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/lynchsto/public_html/auth/register.php on line 3
+[21-Oct-2022 02:44:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function load() in /home/lynchsto/public_html/auth/register.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/lynchsto/public_html/auth/register.php on line 3
+[21-Oct-2022 02:44:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function load() in /home/lynchsto/public_html/auth/register.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/lynchsto/public_html/auth/register.php on line 3

@@ -1,0 +1,101 @@
+<?php
+session_start();
+require_once '../mainconfig.php';
+$guest = true;
+if(isset($_POST['tombol'])){
+    $tipe = $_POST['tipe'];
+    $nick = $_POST['nick'];
+    $phone = $_POST['phone'];
+    $desk = $_POST['desk'];
+    if(empty($tipe) OR empty($nick) OR empty($phone) OR empty($desk)){
+        $_SESSION['alert'] = ['danger', 'Failed!', 'Harap Mengisi Semua Form Yang Ada.'];
+    }else{
+        $wapi = $db->query("SELECT * FROM options WHERE opt_name='tp-key'")->fetch_assoc();
+        $wap = $db->query("SELECT * FROM options WHERE opt_name='tp-phone'")->fetch_assoc();
+        $WhatsApp->sendMessage('https://waa.tpulsa.xyz/',$wapi['opt_value'],wap['opt_value'],"*".$tipe."*\n- Nama : *".$nick."*\n- Phone : *https://wa.me/".$phone."*\n*".$desk."*\n\n*BY ".config('web','title')."*");
+        $_SESSION['alert'] = ['success', 'Success!', 'Pesan Telah Terkirim.'];
+    }
+}
+
+include_once '../layouts/header.php'; ?>
+<div class="row justify-content-center">
+    <div class="col-md-6 col-12">
+        <div class="card">
+            <div class="card-header">
+                <h4 class="card-title">Hubungi Kami</h4>
+            </div>
+            <div class="card-body card-dashboard">
+                <form action="" method="POST">
+                    <div class="row mb-1">
+                        <div class="col-6">
+                            <label>Tipe :</label>
+                            <select class="form-control" name="tipe">
+                                <option value="">Pilih Tipe</option>
+                                <option value="Masalah Order">Masalah Order</option>
+                                <option value="Salah Nominal Transfer">Salah Nominal Transfer</option>
+                                <option value="Ingin Membuat Web Seperti Ini?">Ingin Membuat Web Seperti Ini?</option>
+                            </select>
+                        </div>
+                        <div class="col-6">
+                            <label>Nama :</label>
+                            <input type="text" class="form-control" placeholder="Nama/Username" autocomplete="off" name="nick">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>No Whatsapp :</label>
+                        <input type="number" class="form-control" placeholder="628xxxxxxxx" autocomplete="off" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label>Deskripsi :</label>
+                        <textarea type="text" class="form-control" placeholder="Silahkan Tulis Pesan Anda Secara Detail" autocomplete="off" name="desk" rows="5"></textarea>
+                    </div>
+                    <br>
+                        <button class="btn btn-primary btn-block float-right" style="background:#0d47a1;color:#fff;" type="submit" name="tombol">Kirim<i class="fa fa-paper-plane ml-1"></i></button>
+                    </div>
+                </form>
+            </div>
+
+                <!-- contact us -->
+                <section class="faq-contact">
+                    <div class="row mt-5 pt-75">
+                        <div class="col-12 text-center">
+                            <h2>You still have a question?</h2>
+                            <p class="mb-3">
+                                If you cannot find a question in our FAQ, you can always contact us. We will answer to you shortly!
+                            </p>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="card text-center faq-contact-card shadow-none py-1">
+                                <div class="card-body">
+                                    <div class="avatar avatar-tag bg-light-primary mb-2 mx-auto">
+                                        <i data-feather="phone-call" class="font-medium-3"></i>
+                                    </div>
+                                    <h4><a href="https://wa.me/6287758905123">
+                                        <span>WhatsApp Kami</span>
+                                    </a></h4>
+                                    <span class="text-body">Jam Kerja 07:30 - 22:30</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="card text-center faq-contact-card shadow-none py-1">
+                                <div class="card-body">
+                                    <div class="avatar avatar-tag bg-light-primary mb-2 mx-auto">
+                                        <i data-feather="mail" class="font-medium-3"></i>
+                                    </div>
+                                    <h4>junaidiahmad19072004@gmail.com</h4>
+                                    <span class="text-body">Best way to get answer faster!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!--/ contact us -->
+            
+            
+            
+            
+        </div>
+    </div>
+</div>
+<?php include_once '../layouts/footer.php'; ?>

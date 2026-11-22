@@ -1,0 +1,124 @@
+            .fo-menu {
+                background: #fff;
+                position: fixed;
+                width: 100%;
+                padding: 10px 10px 0 10px;
+                bottom: 0;
+                text-align: center;
+                border-top: 1px solid #edebeb;
+                display: none;
+                left: 0;
+            }
+            .fo-item {
+                padding-top: 3px;
+                padding-bottom: 6px;
+                border-bottom: 3px solid #fff;
+                width: 19%;
+                display: inline-block;
+                text-align: center;
+            }
+            .fo-item i {
+                display: block;
+                margin-bottom: 5px;
+                color: #6E6B7B;
+            }
+            .fo-item span {
+                display: block;
+                font-size: 11px;
+                font-weight: 500;
+                color: #6E6B7B;
+            }
+            .fo-icon-center {
+                background: #7367F0;
+                height: 46px;
+                width: 46px;
+                position: relative;
+                margin: -40px auto 10px;
+                text-align: center;
+                border-radius: 50%;
+                font-size: 19px;
+            }
+            .fo-icon-center i {
+                color: #fff;
+                padding-top: 12px;
+            }
+            .fo-item.active {
+                border-color: #7367F0;
+            }
+            @media only screen and (max-width: 600px) {
+                .fo-menu {
+                    display: block;
+                }
+                html .content.app-content {
+                    padding-bottom: 80px !important;
+                }
+            }
+            .metode-primary {
+            background-color: #7367F0 !important;
+            }
+            #metode-select{    
+                display: inline-block;
+                width: 60px;
+                height: 80px;
+                position: relative;
+                float: right;
+                margin-top: -64px;
+                transform: rotate(45deg);
+                margin-right: -60px;
+            }
+            .float-start {
+                float: left!important;
+            }
+            .form-switch {
+                padding-left: 2.5em;
+            }
+            .form-check {
+                display: block;
+                margin-bottom: 0.125rem;
+                min-height: 1.44rem;
+                padding-left: 1.5em;
+            }
+            .form-switch .form-check-input:checked {
+            background-image: url(/assets/images/clear-sun_icon-icons.com_54320.png);
+            background-position: 100%;
+            }
+            .form-check-input:checked[type=checkbox] {
+            background-image: url(/assets/images/pngwing.com.png);
+            }
+            .form-switch .form-check-input {
+            background-image: url(/assets/images/clear-sun_icon-icons.com_54320.png);
+            background-position: 0;
+            border-radius: 2em;
+            margin-left: -2.5em;
+            transition: background-position .15s ease-in-out;
+            width: 2em;
+            }
+            .form-check-input:checked {
+            background-color: #7367F0;
+            border-color: #7367F0;
+            }
+            .form-check-input[type=checkbox] {
+            border-radius: 0.25em;
+            }
+            .form-check .form-check-input {
+                float: left;
+                margin-left: -1.5em;
+            }
+            .form-check-input {
+            -webkit-print-color-adjust: exact;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-color: #fff;
+            background-position: 50%;
+            background-repeat: no-repeat;
+            background-size: contain;
+            border: 1px solid rgba(0,0,0,.25);
+            color-adjust: exact;
+            height: 1em;
+            margin-top: 0.3em;
+            vertical-align: top;
+            width: 1em;
+            }
+            
+
